@@ -1,6 +1,6 @@
 # Morpeace website — status
 
-Last updated: 2026-11-22
+Last updated: 2026-12-26
 
 ## What is live
 - **Site:** https://www.morpeace.com. Vite + React 19 + Tailwind 4 + GSAP, in `app/`.
@@ -38,4 +38,5 @@ Last updated: 2026-11-22
 - **Native label:** chikoo, guava, sitaphal, ramphal and coconut are marked native, following the April report. They are not native to India. Correcting them lowers 84% to about 75%.
 - **Tamarind #360:** it has three stems recorded (8,971 kg CO₂e). Is it one tree or three?
 - **Fungi:** names are descriptions only, not identified species.
-- **Untracked folders:** `app-next/` (a Next.js copy), `other material/` and root image files are not in git. Keep or delete?
+- **Untracked (not in git, decide keep or delete):** `app-next/` (a Next.js copy, 717 MB, 8 files of it already tracked), `other material/`, root images (logo, feather), `network.txt`, reviews snapshots, `scripts/` review JSONs, `trees.csv/.geojson`, `generate_audio.py`, `merge_reviews.py`.
+- **Git (2026-12-26):** `main` pushed; `.superpowers/`, `.vite/` ignored; design docs committed.
